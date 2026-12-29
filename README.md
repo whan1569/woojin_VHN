@@ -2,7 +2,7 @@
 
 유압 실린더의 자동 반복 시험, 계측 데이터 수집 및 시험 결과 관리 시스템을 위한 개발·검증 프로젝트.
 
-> 상태: 요구사항 정의 단계 (Draft, 2026-12-29). 이 저장소는 공개 가능한 일반화된 설계 자료만 관리하며, 실제 설비에 대한 제작·운전 승인 문서가 아니다.
+> 상태: 요구사항 기준선 / 데이터 상세 명세 초안 (Draft, 2026-12-29). 이 저장소는 공개 가능한 일반화된 설계 자료만 관리하며, 실제 설비에 대한 제작·운전 승인 문서가 아니다.
 
 ## 개발 절차
 
@@ -15,12 +15,27 @@
 
 ## 요구사항 문서
 
-- [프로젝트 범위와 문서 상태](01_requirements/project_scope.md)
-- [기능 요구사항](01_requirements/functional_requirements.md)
-- [비기능 및 안전 요구사항](01_requirements/nonfunctional_and_safety_requirements.md)
-- [확인된 기술 검증 결과](01_requirements/confirmed_findings.md)
-- [미확정 항목 및 협의 사항](01_requirements/open_questions.md)
-- [요구사항 구체화 및 프로토타입 추적표](01_requirements/traceability.md)
+- [프로젝트 범위와 문서 상태](01_요구사항/project_scope.md)
+- [기능 요구사항](01_요구사항/functional_requirements.md)
+- [비기능 및 안전 요구사항](01_요구사항/nonfunctional_and_safety_requirements.md)
+- [확인된 기술 검증 결과](01_요구사항/confirmed_findings.md)
+- [미확정 항목 및 협의 사항](01_요구사항/open_questions.md)
+- [요구사항 구체화 및 프로토타입 추적표](01_요구사항/traceability.md)
+
+## 상세 명세
+
+- [데이터 상세 명세](02_상세명세/data_specification.md)
+- [데이터 사전](02_상세명세/data_dictionary.md)
+- [PLC 태그 매핑 및 확인 방법](02_상세명세/plc_mapping_template.md)
+
+## 디렉터리 계획
+
+- `01_요구사항/` — 요구사항 및 기술 검증 기준선
+- `02_상세명세/` — 데이터, I/O, 제어 및 통신의 구체화 (현재 데이터만 작성)
+- `03_설계/` — 예정
+- `04_프로토타입/` — 예정
+- `05_구현/` — 예정
+- `06_검증/` — 예정
 
 ## 설계 원칙
 
