@@ -290,7 +290,7 @@ Get-ChildItem $root -Recurse -File -Include *.h,*.typ |
 
 ## 9. E08 — CMS 통신 모드 활성화 전후 비교
 
-사용자가 승인된 테스트 대상으로 기존 HMI의 CMS 통신 모드를 활성화한 전후의 PowerShell 결과이다. 표준 Modbus TCP 포트 502 외의 사내 추가 포트는 대체 표기하였다.
+사용자가 테스트 대상으로 사용한 기존 장비에서 HMI의 CMS 통신 모드를 활성화한 전후 PowerShell 결과이다. 표준 Modbus TCP 포트 502 외의 사내 추가 포트는 대체 표기하였다.
 
 명령 형식:
 
@@ -334,7 +334,7 @@ $client.ReceiveTimeout = 3000
 $client.SendTimeout = 3000
 # ConnectAsync 후 GetStream(), FC03 요청 송신
 # [실제 요청] Transaction=1, Protocol=0, Length=6,
-# Unit=1, Function=3, 승인된 시작주소, Quantity=2
+# Unit=1, Function=3, 조사된 시작주소, Quantity=2
 $stream.Write($request, 0, $request.Length)
 $header = Read-Exact $stream 6
 $length = ([int]$header[4] * 256) + $header[5]
