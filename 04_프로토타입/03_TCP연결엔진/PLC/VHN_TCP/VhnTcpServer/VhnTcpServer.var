@@ -1,0 +1,25 @@
+VAR
+    RunRequest : BOOL := FALSE;
+    BindAddress : STRING[15];
+    State : VhnTcpState;
+    ListenerId : UDINT;
+    ClientId : UDINT;
+    ListenerValid : BOOL;
+    ClientValid : BOOL;
+    PeerAddress : STRING[15];
+    EchoBuffer : ARRAY[0..511] OF USINT;
+    EchoLength : UDINT;
+    RetryScans : UDINT;
+    CloseScans : UDINT;
+    LastStatus : UINT;
+    LastErrorState : VhnTcpState;
+    ConnectionCount : UDINT;
+    ReceivedBytes : UDINT;
+    SentBytes : UDINT;
+    ActiveAddress : STRING[15];
+    OpenFb : TcpOpen;
+    AcceptFb : TcpServer;
+    RecvFb : TcpRecv;
+    SendFb : TcpSend;
+    CloseFb : TcpClose;
+END_VAR
